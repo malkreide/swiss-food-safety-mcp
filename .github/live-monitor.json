@@ -1,0 +1,8 @@
+{
+  "workflow": "live-tests.yml",
+  "sources": [
+    "agriculture.ld.admin.ch"
+  ],
+  "max_age_hours": 192,
+  "expected_cron": "33 5 * * 1"
+}
